@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My App</title>
+</head>
+<body>
+    <h1>Message App 🚀</h1>
+
+    <form method="POST" action="/add">
+        <input type="text" name="message" placeholder="Enter message" required>
+        <button type="submit">Add</button>
+    </form>
+
+    <h2>Messages:</h2>
+    <ul>
+        {% for msg in messages %}
+            <li>{{ msg[1] }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
